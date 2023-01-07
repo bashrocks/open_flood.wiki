@@ -21,5 +21,5 @@ Create a setting to select a color scheme.
 
 ### Customize the number of available turns.
 
-Have the game calculate minimum turns to complete the puzzle.
-Remove the forced end of the game, in exchange for golf-style scores, par being 2 turns above the minimum.
+- Have the game calculate minimum turns to complete the puzzle.
+- Remove the forced end of the game, in exchange for golf-style scores, par being 2 turns above the minimum.
