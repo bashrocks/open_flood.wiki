@@ -16,8 +16,8 @@ A flood fill puzzle game for Android, forked from GunshipPenguin.
 
 - Locate color schemes in files.
 - Add better color schemes.
-Create a setting to select a color scheme.
-(Test outlining color blocks for visibility improvement.)
+- Create a setting to select a color scheme.
+- (Test outlining color blocks for visibility improvement.)
 
 ### Customize the number of available turns.
 
